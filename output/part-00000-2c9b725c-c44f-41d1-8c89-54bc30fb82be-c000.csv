@@ -1,0 +1,5 @@
+dept_id,id,name,salary,gender,dept_name,salary catogory
+101,1,Adarsh,50000,M,IT,Medium
+101,3,Aman,45000,M,IT,Low
+103,4,Neha,52000,F,Finance,high
+101,6,unknown,55000,M,IT,high

@@ -1,0 +1,8 @@
+id,name,dept_id,salary,gender
+1,Adarsh,101,50000,M
+2,Rohit,102,,M
+3,Aman,101,45000,M
+4,Neha,103,52000,F
+5,Pooja,104,,F
+5,Pooja,104,,F
+6,,101,55000,M
